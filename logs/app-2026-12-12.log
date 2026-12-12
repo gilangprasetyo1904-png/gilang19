@@ -1,0 +1,5 @@
+[2026-12-12 20:18:28] [ERROR] Database connection failed {"error":"SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it"}
+[2026-12-12 20:19:34] [INFO] User logged in {"user_id":2,"role":"customer"}
+[2026-12-12 20:20:18] [INFO] New customer registered {"user_id":3,"email":"gilang@gmail.com"}
+[2026-12-12 20:20:26] [INFO] User logged in {"user_id":3,"role":"customer"}
+[2026-12-12 20:22:29] [INFO] User logged in {"user_id":1,"role":"admin"}

@@ -1,0 +1,16 @@
+[2026-12-11 00:38:42] [INFO] User logged in {"user_id":2,"role":"customer"}
+[2026-12-11 00:38:42] [ERROR] Call to undefined function rupiah() {"file":"C:\\xampp\\htdocs\\toko-komputer-gilang\\app\\views\\home\\index.php","line":157,"trace":"#0 C:\\xampp\\htdocs\\toko-komputer-gilang\\app\\core\\controller.php(23): require()\n#1 C:\\xampp\\htdocs\\toko-komputer-gilang\\app\\controllers\\homecontroller.php(20): App\\Core\\Controller->view('home\/index', Array)\n#2 [internal function]: App\\Controllers\\HomeController->index()\n#3 C:\\xampp\\htdocs\\toko-komputer-gilang\\app\\core\\router.php(81): call_user_func_array(Array, Array)\n#4 C:\\xampp\\htdocs\\toko-komputer-gilang\\public\\index.php(55): App\\Core\\Router->dispatch('\/toko-komputer-...', 'GET')\n#5 {main}"}
+[2026-12-11 01:26:28] [INFO] User logged in {"user_id":2,"role":"customer"}
+[2026-12-11 01:43:54] [INFO] User logged in {"user_id":1,"role":"admin"}
+[2026-12-11 01:59:58] [INFO] User logged in {"user_id":2,"role":"customer"}
+[2026-12-11 02:20:38] [INFO] User logged in {"user_id":1,"role":"admin"}
+[2026-12-11 08:44:37] [INFO] User logged in {"user_id":2,"role":"customer"}
+[2026-12-11 08:45:53] [INFO] User logged in {"user_id":2,"role":"customer"}
+[2026-12-11 08:50:22] [INFO] User logged in {"user_id":1,"role":"admin"}
+[2026-12-11 09:07:47] [INFO] User logged in {"user_id":2,"role":"customer"}
+[2026-12-11 09:08:46] [INFO] User logged in {"user_id":1,"role":"admin"}
+[2026-12-11 11:16:25] [INFO] User logged in {"user_id":1,"role":"admin"}
+[2026-12-11 11:23:21] [INFO] User logged in {"user_id":2,"role":"customer"}
+[2026-12-11 11:24:21] [INFO] User logged in {"user_id":1,"role":"admin"}
+[2026-12-11 11:33:40] [INFO] User logged in {"user_id":2,"role":"customer"}
+[2026-12-11 11:41:24] [INFO] User logged in {"user_id":1,"role":"admin"}
