@@ -1,0 +1,63 @@
+:root {
+    --tg-primary: #0d6efd;
+    --tg-dark: #0f172a;
+    --tg-surface: #ffffff;
+    --tg-bg: #f8fafc;
+}
+
+body {
+    background-color: var(--tg-bg);
+    color: #1e293b;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.product-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 0.75rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    background: var(--tg-surface);
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.08);
+    border-color: #cbd5e1;
+}
+
+.product-card img {
+    height: 200px;
+    object-fit: cover;
+    width: 100%;
+    background-color: #f1f5f9;
+}
+
+.hero-banner {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+    border-radius: 1rem;
+    color: #ffffff;
+}
+
+.badge-stock-low {
+    background-color: #fef3c7;
+    color: #92400e;
+    border: 1px solid #fde68a;
+}
+
+.navbar-brand {
+    letter-spacing: -0.3px;
+}
+
+.footer-dark {
+    background-color: #0f172a;
+    color: #94a3b8;
+}
+
+.footer-dark a {
+    color: #cbd5e1;
+    text-decoration: none;
+}
+
+.footer-dark a:hover {
+    color: #ffffff;
+}
